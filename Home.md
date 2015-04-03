@@ -8,6 +8,6 @@ http://localhost:4491 http: Drop.Camp WebRTCP
 http://localhost:4492 http: Drop.Camp Webfinger  
 http://localhost:4493 http: Drop.Camp STUN  
 http://localhost:4494 http: Drop.Camp TURN  
-http://localhost:4495 http: Drop.Camp PubSub  
+http://localhost:4495 http: Drop.Camp PubSub (udp 4495)  
 http://localhost:4496 http: Drop.Camp IdRP  
   
